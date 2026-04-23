@@ -150,6 +150,6 @@ Student cancels registration
 
 <div align="center">
 
-Made with ☕ and Java — Richfield 2025
+Made with ☕ and Java — Richfield 2026
 
 </div>

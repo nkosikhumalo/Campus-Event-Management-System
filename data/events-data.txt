@@ -1,0 +1,5 @@
+1|Welcome Back Orientation Day|15/08/2025|09:00|Main Hall Block A|100|STU001,STU002,STU003|STU004
+2|Java Programming Workshop|22/08/2025|14:00|Computer Lab 3|30|STU001,STU005,STU006,STU007|
+3|Career Fair 2025|05/09/2025|10:00|Sports Hall|200|STU002,STU003,STU008|
+4|Math Tutoring Session|10/09/2025|13:00|Room 204|15|STU009,STU010|
+5|End of Term Braai|20/11/2025|17:00|Campus Grounds|80||
